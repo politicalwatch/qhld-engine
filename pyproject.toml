@@ -1,22 +1,22 @@
 [project]
 name = "qhld-engine"
-version = "2.0.0"
+version = "2.0.1"
 description = "QHLD Engine"
 authors = [{ name = "pr3ssh" }]
 requires-python = ">=3.12"
 
 dependencies = [
-    "beautifulsoup4==4.12.3",
-    "cssselect==1.2.0",
-    "pdf2image==1.17.0",
+    "beautifulsoup4==4.15.0",
+    "cssselect==1.6.0",
+    "pdf2image==1.17.1",
     "pdfminer.six==20260107",
-    "pydantic-settings==2.14.2",
+    "pydantic-settings==2.16.4",
     "pytesseract==0.3.13",
-    "python-docx==1.1.2",
+    "python-docx==1.2.0",
     "python-pptx==1.0.2",
-    "requests-futures==1.0.2",
+    "requests-futures==1.1.0",
     "thefuzz==0.22.1",
-    "tqdm==4.67.1",
+    "tqdm==4.70.2",
     "typer>=0.16.0",
     "qhld-data",
     "qhld-tasks",
@@ -35,8 +35,8 @@ packages = ["qhld_engine"]
 [dependency-groups]
 dev = [
     "ipdb==0.13.13",
-    "pytest==9.1.1",
-    "testcontainers[mongodb]==4.14.2",
+    "pytest==9.2.0",
+    "testcontainers[mongodb]==4.15.0",
 ]
 
 [tool.pytest.ini_options]
@@ -48,8 +48,8 @@ markers = [
 ]
 
 [tool.uv.sources]
-qhld-data  = { git = "https://github.com/politicalwatch/qhld-data.git", tag = "v2.0.1" }
-qhld-tasks = { git = "https://github.com/politicalwatch/qhld-tasks.git", tag = "v2.0.2" }
+qhld-data  = { git = "https://github.com/politicalwatch/qhld-data.git", tag = "v2.0.3" }
+qhld-tasks = { git = "https://github.com/politicalwatch/qhld-tasks.git", tag = "v2.0.4" }
 
 [tool.uv]
 package = true
