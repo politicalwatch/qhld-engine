@@ -4,3 +4,8 @@ __pycache__
 .coverage
 htmlcov/
 local_config.py
+.git
+.env
+.claude
+.DS_Store
+.pytest_cache
